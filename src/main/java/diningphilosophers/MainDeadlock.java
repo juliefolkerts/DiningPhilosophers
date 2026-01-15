@@ -26,3 +26,7 @@ public class MainDeadlock {
         }
     }
 }
+
+
+//Modifier 'public' is redundant for 'main' method on Java 25
+//Parameter 'args' is never used
